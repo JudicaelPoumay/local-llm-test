@@ -1,0 +1,1 @@
+Write a Python function to reverse a singly linked list in O(n) time.

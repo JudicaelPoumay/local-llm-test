@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Llama-3-8B-Instruct",
+    "path": "models/llama-3-8b-instruct.gguf"
+  },
+  {
+    "name": "Mistral-7B-Instruct-v0.2",
+    "path": "models/mistral-7b-instruct-v0.2.gguf"
+  }
+]
